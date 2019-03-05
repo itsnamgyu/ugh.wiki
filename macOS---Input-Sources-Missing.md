@@ -8,3 +8,5 @@ sudo rm ~/Library/Preferences/com.apple.HIToolbox.plist ~/Library/Preferences/By
 2. Restart
 
 3. Done
+
+**EDIT: NEVER F*CKING DO THIS. WILL POST FIX SOON**
