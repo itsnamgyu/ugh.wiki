@@ -40,7 +40,7 @@ Use `{{ form }}` variable within template.
 
 ### Bootstrap Login Template
 ```html
-<form id="login-form" method="post">
+<form method="post">
   {% csrf_token %}
   <div class="form-group">
     <label for="id_login">{% trans 'Email' %}</label>
@@ -66,7 +66,7 @@ Use `{{ form }}` variable within template.
 
 ### Bootstrap Signup Template
 ```html
-<form id="login-form" method="post">
+<form method="post">
   {% csrf_token %}
   <div class="form-group">
     <label for="id_email">{% trans 'Email' %}</label>
