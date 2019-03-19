@@ -35,3 +35,56 @@ path('login', LoginView.as_view(template_name='login.html'), name='account_login
 path('signup', SignupView.as_view(template_name='signup.html'), name='account_signup'),
 path('logout', LogoutView.as_view(), name='account_logout'),
 ```
+
+Use `{{ form }}` variable within template.
+
+### Bootstrap Login Template
+```html
+<form id="login-form" method="post">
+  {% csrf_token %}
+  <div class="form-group">
+    <label for="id_login">{% trans 'Email' %}</label>
+    <input class="form-control" type="email" name="login" autofocus="" required="" id="id_login">
+    <div class="invalid">
+      {{ form.login.errors.as_text }}
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="id_password1">{% trans 'Password' %}</label>
+    <input class="form-control" type="password" name="password" required="" id="id_password">
+    <div class="invalid">
+      {{ form.password.errors.as_text }}
+    </div>
+  </div>
+  <div class="invalid">
+    {{ form.non_field_errors.as_text }}
+  </div>
+  <a href="{% url 'account_signup' %}?next={{ request.GET.next }}">{% trans 'Sign Up' %}</a>
+  <button type="submit" class="btn">{% trans 'Sign In' %}</button>
+</form>
+```
+
+### Bootstrap Signup Template
+```html
+<form id="login-form" method="post">
+  {% csrf_token %}
+  <div class="form-group">
+    <label for="id_email">{% trans 'Email' %}</label>
+    <input class="form-control" type="email" name="email" autofocus="" required="" id="id_email">
+    <div class="invalid">
+      {{ form.email.errors.as_text }}
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="id_password1">{% trans 'Password' %}</label>
+    <input class="form-control" type="password" name="password1" required="" id="id_password1">
+    <div class="invalid">
+      {{ form.password1.errors.as_text }}
+    </div>
+  </div>
+  <div class="invalid">
+    {{ form.non_field_errors.as_text }}
+  </div>
+  <button type="submit" class="btn">{% trans 'Sign Up' %}</button>
+</form>
+```
