@@ -1,5 +1,3 @@
-# Django - allauth Setup
-
 Read the [allauth docs](https://django-allauth.readthedocs.io/en/latest/installation.html) for basic installation.
 
 ## Enable Email
