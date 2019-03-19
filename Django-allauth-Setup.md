@@ -31,9 +31,13 @@ EMAIL_PORT = 587
 ```python3
 from allauth.account.views import LoginView, LogoutView, SignupView
 
-path('login', LoginView.as_view(template_name='login.html'), name='account_login'),
-path('signup', SignupView.as_view(template_name='signup.html'), name='account_signup'),
-path('logout', LogoutView.as_view(), name='account_logout'),
+urlpatterns = [
+    path('login', LoginView.as_view(template_name='login.html'), name='account_login'),
+    path('signup', SignupView.as_view(template_name='signup.html'), name='account_signup'),
+    path('logout', LogoutView.as_view(), name='account_logout'),
+
+    path('', include('social_django.urls', namespace='social')),
+]
 ```
 
 Use `{{ form }}` variable within template.
