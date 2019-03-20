@@ -32,7 +32,9 @@ body {
 }
 
 @media (min-width: 576px) {
-    font-size: 16px;
+    html {
+        font-size: 16px;
+    }
 
     .t-16 {
         font-size: 1rem;
