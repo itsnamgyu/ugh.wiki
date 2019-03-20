@@ -25,16 +25,24 @@ EMAIL_HOST_PASSWORD = ''
 EMAIL_PORT = 587
 ```
 
-## Views
+## Urls & Views
 ```python3
 from allauth.account.views import LoginView, LogoutView, SignupView
 
 urlpatterns = [
-    path('accounts/login', LoginView.as_view(template_name='login.html'), name='account_login'),
-    path('accounts/signup', SignupView.as_view(template_name='signup.html'), name='account_signup'),
-    path('accounts/logout', LogoutView.as_view(), name='account_logout'),
+    path('account/login', LoginView.as_view(template_name='login.html'), name='account_login'),
+    path('account/signup', SignupView.as_view(template_name='signup.html'), name='account_signup'),
+    path('account/logout', LogoutView.as_view(), name='account_logout'),
 
     path('', include('social_django.urls', namespace='social')),
+]
+```
+
+## Default URLs
+You might not want to include this in production.
+```python3
+urlpatterns = [
+    path('allauth/', include('allauth.urls')),
 ]
 ```
 
