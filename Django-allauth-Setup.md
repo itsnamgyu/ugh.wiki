@@ -6,6 +6,7 @@ ACCOUNT_EMAIL_REQUIRED = True
 ACCOUNT_AUTHENTICATION_METHOD = 'email'
 ACCOUNT_USERNAME_REQUIRED = False
 ACCOUNT_UNIQUE_EMAIL = True
+ACCOUNT_EMAIL_VERIFICATION = 'none'
 ```
 
 ## Etc
@@ -34,15 +35,15 @@ urlpatterns = [
     path('account/signup', SignupView.as_view(template_name='signup.html'), name='account_signup'),
     path('account/logout', LogoutView.as_view(), name='account_logout'),
 
-    path('', include('social_django.urls', namespace='social')),
+    re_path(r'^account/login/$', views.login, name='account_login'),
+    re_path(r'^account/signup/$', views.signup, name='account_signup'),
 ]
 ```
 
 ## Default URLs
-You might not want to include this in production.
 ```python3
 urlpatterns = [
-    path('allauth/', include('allauth.urls')),
+    re_path(r'^account/', include('allauth.urls')),
 ]
 ```
 
