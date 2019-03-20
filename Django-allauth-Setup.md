@@ -1,5 +1,11 @@
 Read the [allauth docs](https://django-allauth.readthedocs.io/en/latest/installation.html) for basic installation.
 
+## Django Default Settings
+```python3
+LOGIN_REDIRECT_URL = '/'
+ACCOUNT_LOGOUT_REDIRECT_URL = '/'
+```
+
 ## Enable Email
 ```python3
 ACCOUNT_EMAIL_REQUIRED = True
