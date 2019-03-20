@@ -27,11 +27,21 @@ body {
 ## Font Size
 
 ```css
+html {
+    font-size: 14px;
+}
+
 .t-16 {
     font-size: 16px;
 }
 
 @media (min-width: 576px) {
+    html {
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 768px) {
     html {
         font-size: 16px;
     }
@@ -41,15 +51,9 @@ body {
     }
 }
 
-@media (min-width: 768px) {
-    html {
-        font-size: 18px;
-    }
-}
-
 @media (min-width: 1200px) {
     html {
-        font-size: 20px;
+        font-size: 18px;
     }
 }
 ```
