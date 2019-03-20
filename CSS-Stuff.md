@@ -108,3 +108,37 @@ img {
     color: #222;
 }
 ```
+
+## Bootstrap m-6
+Should use [scss](https://stackoverflow.com/questions/46119384/bootstrap-4-add-more-sizes-spacing) instead.
+```
+.mt-6 {
+    margin-top: 5rem !important;
+}
+
+.mb-6 {
+    margin-bottom: 5rem !important;
+}
+
+.ml-6 {
+    margin-left: 5rem !important;
+}
+
+.mr-6 {
+    margin-right: 5rem !important;
+}
+
+.mx-6 {
+    margin-left: 5rem !important;
+    margin-right: 5rem !important;
+}
+
+.my-6 {
+    margin-top: 5rem !important;
+    margin-bottom: 5rem !important;
+}
+
+.m-6 {
+    margin: 5rem !important;
+}
+```
