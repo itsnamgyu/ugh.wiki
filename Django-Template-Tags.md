@@ -1,5 +1,6 @@
 ## User
 ```
 {% if user.is_authenticated %}
+{% else %}
 {% endif %}
 ```
