@@ -78,5 +78,5 @@ id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
 ```
 
 ## Misc
-(BigAutoField)[https://docs.djangoproject.com/en/2.1/ref/models/fields/#bigautofield]
-(SlugField)[https://docs.djangoproject.com/en/2.1/ref/models/fields/#slugfield]
+[BigAutoField](https://docs.djangoproject.com/en/2.1/ref/models/fields/#bigautofield)
+[SlugField](https://docs.djangoproject.com/en/2.1/ref/models/fields/#slugfield)
