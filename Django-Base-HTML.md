@@ -1,3 +1,4 @@
+```html
 <!doctype html>
 <html>
 <head>
@@ -25,3 +26,4 @@
 	{% endblock %}
 </body>
 </html>
+```
