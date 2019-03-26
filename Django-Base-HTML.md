@@ -27,3 +27,21 @@
 </body>
 </html>
 ```
+
+```
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+	American Society of Sciences and Arts Convergence
+{% endblock %}
+
+{% block head %}
+{% endblock %}
+
+{% block body %}
+{% endblock %}
+
+{% block body_script %}
+{% endblock %}
+```
