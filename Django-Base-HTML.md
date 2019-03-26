@@ -33,7 +33,6 @@
 {% load static %}
 
 {% block title %}
-	American Society of Sciences and Arts Convergence
 {% endblock %}
 
 {% block head %}
