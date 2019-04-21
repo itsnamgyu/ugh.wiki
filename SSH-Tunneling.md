@@ -1,4 +1,4 @@
-Consider three hosts: a personal AWS server `aws`, a school server that only allows SSH connections `school`, and a PC within the school network `pc`.
+Consider three hosts: a personal AWS server with all ports open (`aws`), a school server that only allows SSH connections (`school`), and a PC hidden in the school network (`pc`).
 
 SSH tunneling redirects *connections* from a local port (`aws:33333`), to another endpoint (`pc:22222`), via another server (`school`). Communication to `aws:33333` can be regarded as direct communication to `pc:22222`, regardless of protocol. The SSH protocol is involved in the authentication between `aws` and `school`. Here is the link of trust.
 
