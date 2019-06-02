@@ -1,6 +1,7 @@
 Read the [allauth docs](https://django-allauth.readthedocs.io/en/latest/installation.html) for basic installation.
 
 ## Django Default Settings
+
 ```python3
 LOGIN_REDIRECT_URL = '/'
 ACCOUNT_LOGOUT_REDIRECT_URL = '/'
@@ -17,6 +18,14 @@ AUTHENTICATION_BACKENDS = (
 
 ```python3
 
+## Required
+
+Honestly, I still don't know why.
+
+```
+SITE_ID = 1
+```
+
 ## Enable Email
 ```python3
 ACCOUNT_EMAIL_REQUIRED = True
@@ -27,6 +36,7 @@ ACCOUNT_EMAIL_VERIFICATION = 'none'
 ```
 
 ## Etc
+
 ```python3
 ACCOUNT_SIGNUP_PASSWORD_ENTER_TWICE = False
 ACCOUNT_SESSION_REMEMBER = True
@@ -34,6 +44,7 @@ ACCOUNT_LOGOUT_ON_GET = True
 ```
 
 ## Email Verification (via Gmail)
+
 ```python3
 ACCOUNT_EMAIL_VERIFICATION = 'none'
 EMAIL_USE_TLS = True
@@ -44,6 +55,7 @@ EMAIL_PORT = 587
 ```
 
 ## Urls & Views
+
 ```python3
 from allauth.account.views import LoginView, LogoutView, SignupView
 
@@ -58,6 +70,7 @@ urlpatterns = [
 ```
 
 ## Default URLs
+
 ```python3
 urlpatterns = [
     re_path(r'^account/', include('allauth.urls')),
@@ -67,6 +80,7 @@ urlpatterns = [
 Use `{{ form }}` variable within template.
 
 ### Bootstrap Login Template
+
 ```html
 <form method="post">
   {% csrf_token %}
