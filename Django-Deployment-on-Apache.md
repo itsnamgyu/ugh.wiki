@@ -1,3 +1,5 @@
+Change PROJECT_DIR and PROJECT_DOMAIN.
+
 ### Install Dependencies
 
 ```bash
@@ -19,7 +21,7 @@ sudo chown www-data .
 
 ### Apache Settings
 
-Change PROJECT_DIR and PROJECT_DOMAIN. These settings assume that your project is in this structure.
+These settings assume that your project is in this structure.
 
 ```
 app/
