@@ -3,7 +3,7 @@
 The following settings include
 
 - Django template highlighting
-- Automatically completes HTML tags (<div> → </div>)
+- Automatically completes HTML tags (\<div\> → \</div\>)
 - Automatically rename paired HTML tags on edit
 - Auto format on save via `jsbeautify`
 - Tab size: 2
