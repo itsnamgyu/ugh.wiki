@@ -36,7 +36,7 @@ venv/
 ```apache
 <VirtualHost *:80>
 	ServerName PROJECT_DOMAIN
-	ServerAlias PROJECT_DOMAIN
+	ServerAlias www.PROJECT_DOMAIN
 	ServerAdmin support@PROJECT_DOMAIN
 
 	# Serving static files
