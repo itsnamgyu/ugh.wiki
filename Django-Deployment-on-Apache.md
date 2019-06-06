@@ -34,17 +34,17 @@ venv/
 
 ```apache
 <VirtualHost *:80>
-	ServerName PROJECT_DIR
-	ServerAlias www.PROJECT_DIR
-	ServerAdmin support@PROJECT_DIR
+	ServerName PROJECT_DOMAIN
+	ServerAlias PROJECT_DOMAIN
+	ServerAdmin support@ PROJECT_DOMAIN
 
 	# Serving static files
-	Alias /robots.txt /var/www/PROJECT_DIR/static/robots.txt
-	Alias /favicon.ico /var/www/PROJECT_DIR/static/favicon.ico
+	Alias /robots.txt /var/www/PROJECT_DOMAIN/static/robots.txt
+	Alias /favicon.ico /var/www/PROJECT_DOMAIN/static/favicon.ico
 
-	Alias /static/ /var/www/PROJECT_DIR/static/
+	Alias /static/ /var/www/PROJECT_DOMAIN/static/
 
-	<Directory /var/www/PROJECT_DIR/static>
+	<Directory /var/www/PROJECT_DOMAIN/static>
 	Require all granted
 	</Directory>
 
@@ -59,6 +59,6 @@ venv/
 	WSGIDaemonProcess aijam-us.com processes=2 threads=15 display-name=%{GROUP} python-path=PROJECT_DIR python-home=PROJECT_DIR/venv
 	WSGIProcessGroup PROJECT_DOMAIN
 
-	WSGIScriptAlias / PROJECT_DIR/wsgi.py
+	WSGIScriptAlias / PROJECT_DIR/app/wsgi.py
 </VirtualHost>
 ```
