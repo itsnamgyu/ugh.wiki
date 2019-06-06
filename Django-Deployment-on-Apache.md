@@ -16,6 +16,7 @@ pip install mod-wsgi
 sudo mkdir -p /var/www/PROJECT_DOMAIN
 sudo chown `whoami` /var/www/PROJECT_DOMAIN
 sudo chown www-data db.sqlite3
+sudo chmod g+w db.sqlite3
 sudo chown www-data .
 ```
 
@@ -36,7 +37,7 @@ venv/
 <VirtualHost *:80>
 	ServerName PROJECT_DOMAIN
 	ServerAlias PROJECT_DOMAIN
-	ServerAdmin support@ PROJECT_DOMAIN
+	ServerAdmin support@PROJECT_DOMAIN
 
 	# Serving static files
 	Alias /robots.txt /var/www/PROJECT_DOMAIN/static/robots.txt
