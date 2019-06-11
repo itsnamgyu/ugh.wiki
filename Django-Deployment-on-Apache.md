@@ -3,9 +3,9 @@ Change PROJECT_DIR and PROJECT_DOMAIN.
 ### Install Dependencies
 
 ```bash
-sudo apt install apache2
-sudo apt install python3.6-dev
-sudo apt install apache2-dev
+sudo apt install -y apache2
+sudo apt install -y python3.6-dev
+sudo apt install -y apache2-dev
 ```
 
 ### Create Directories and Set Permissions
