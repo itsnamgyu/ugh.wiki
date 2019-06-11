@@ -63,3 +63,12 @@ venv/
 	WSGIScriptAlias / PROJECT_DIR/app/wsgi.py
 </VirtualHost>
 ```
+
+### Django Commands
+```
+source venv/bin/activate
+python manage.py makemigrations  # this shouldn't happen in real deployment
+python manage.py migrate
+python manage.py collectstatic
+python manage.py test
+```
