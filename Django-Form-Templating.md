@@ -1,0 +1,39 @@
+```django-html
+{% for hidden_field in submission_form.hidden_fields %}
+{{ hidden_field }}
+{% endfor %}
+
+{% if submission_form.non_field_errors %}
+<div class="alert alert-danger" role="alert">
+	{% for error in submission_form.non_field_errors %}
+	{{ error }}
+	{% endfor %}
+</div>
+{% endif %}
+
+{% for field in submission_form.visible_fields %}
+<div class="form-group">
+	{{ field.label_tag }}
+
+	{% if submission_form.is_bound %}
+	{% if field.errors %}
+	{% render_field field class="form-control is-invalid" %}
+	{% for error in field.errors %}
+	<div class="invalid-feedback">
+		{{ error }}
+	</div>
+	{% endfor %}
+	{% else %}
+	{% render_field field class="form-control" %}
+	{% endif %}
+	{% else %}
+	{% render_field field class="form-control" %}
+	{% endif %}
+
+	{% if field.help_text %}
+	<small class="form-text text-muted">{{ field.help_text }}</small>
+	{% endif %}
+</div>
+{% endfor %}
+</div>
+```
